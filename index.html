@@ -7,26 +7,7 @@
 <meta name="description" content="Curious Detours is a small, independent app studio.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<style>
-:root { --bg:#fff; --text:#1c1c1c; --muted:#5f5f5f; --line:#e6e6e6; }
-@media (prefers-color-scheme: dark) { :root { --bg:#191919; --text:#eee; --muted:#a6a6a6; --line:#333; } }
-* { box-sizing:border-box; margin:0; }
-body { min-height:100vh; min-height:100svh; display:flex; flex-direction:column; background:var(--bg); color:var(--text); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-header, footer { padding:20px clamp(20px,5vw,56px); }
-header { display:flex; align-items:center; gap:10px; border-bottom:1px solid var(--line); font-weight:600; }
-header img { width:24px; height:24px; }
-main { flex:1; padding:0 clamp(20px,5vw,56px); }
-.hero { padding:clamp(72px,14vh,140px) 0; }
-section { border-top:1px solid var(--line); padding:48px 0 56px; }
-h2 { font-size:26px; line-height:1.25; font-weight:600; letter-spacing:-.01em; }
-h3 { font-size:18px; font-weight:600; }
-section p { margin-top:14px; color:var(--muted); max-width:38em; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:32px; margin-top:28px; }
-.grid p { margin-top:6px; }
-h1 { font-size:clamp(32px,6vw,56px); line-height:1.15; font-weight:600; letter-spacing:-.02em; max-width:16em; text-wrap:balance; }
-.hero p { margin-top:18px; font-size:clamp(17px,2vw,20px); color:var(--muted); max-width:36em; }
-footer { border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><img src="icon.svg" alt="">Curious Detours</header>
@@ -35,6 +16,24 @@ footer { border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
 <h1>Thoughtful apps, made independently</h1>
 <p>Curious Detours is a small, independent app studio.</p>
 </div>
+<section id="apps">
+<h2>Our apps</h2>
+<h3>Obsessive Completionist</h3>
+<p>Coming soon to iPhone.</p>
+<p>A checklist for people who want to find everything: collectibles, upgrades, and the items that are easy to miss.</p>
+<p>Use it your way. Keep it as a simple checklist, or turn on the extras that suit how you play:</p>
+<ul>
+<li>Track your progress through the story and see only what you can get right now</li>
+<li>Go spoiler-free, and keep things covered until you can reach them</li>
+<li>Show only what you're still missing</li>
+<li>Keep a separate checklist for each playthrough</li>
+<li>Make your own checklist for any game, or start from one of ours</li>
+<li>Swap checklists and playthroughs with friends</li>
+<li>Share a picture when you finish something big</li>
+</ul>
+<p>It works offline, with no ads and nothing to sign up for. Your profile and progress stay on your iPhone.</p>
+<p class="small">Obsessive Completionist is an unofficial, fan-made app. It isn't affiliated with or endorsed by any game publisher.</p>
+</section>
 <section>
 <h2>About the studio</h2>
 <p>Our apps are inspired by everyday experiences, the moments when we catch ourselves thinking, &ldquo;It would be great if there was a tool for this.&rdquo; Each one focuses on doing one thing really well.</p>
@@ -47,7 +46,11 @@ footer { border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
 <div><h3>Shaped by your feedback</h3><p>What makes sense on paper also has to work in practice. We value feedback and suggestions to help ensure that our vision aligns with how you actually use our apps.</p></div>
 </div>
 </section>
+<section id="contact">
+<h2>Contact</h2>
+<p>Questions, suggestions, or found a mistake? Email <a href="mailto:support@curiousdetours.dev">support@curiousdetours.dev</a>.</p>
+</section>
 </main>
-<footer>&copy; 2026 Curious Detours, LLC</footer>
+<footer><span>&copy; 2026 Curious Detours, LLC</span><a href="/">Home</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a></footer>
 </body>
 </html>
